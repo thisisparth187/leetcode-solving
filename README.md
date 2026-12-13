@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thisisparth187/leetcode-solving/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 ## Trie
 |  |
 | ------- |
@@ -31,4 +32,8 @@
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/thisisparth187/leetcode-solving/tree/master/0237-delete-node-in-a-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
