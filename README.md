@@ -24,6 +24,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thisisparth187/leetcode-solving/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/thisisparth187/leetcode-solving/tree/master/0560-subarray-sum-equals-k) |
 ## Trie
 |  |
 | ------- |
@@ -36,4 +37,12 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+## Hash Table
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/thisisparth187/leetcode-solving/tree/master/0560-subarray-sum-equals-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/thisisparth187/leetcode-solving/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
