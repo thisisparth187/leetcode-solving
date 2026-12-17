@@ -1,22 +1,14 @@
 class Solution {
-
-    
     public int smallestDivisor(int[] nums, int threshold) {
-
-        int max = 0;
-        for(int i = 0; i < nums.length; i++){
-            max = Math.max(max, nums[i]);
-        }    
-
         int low = 1;
-        int high = max;
+        int high = 1000000;
         int sum = 0;
         int ans = 1;
         while(low <= high){
             int mid = (low + high) / 2;
             sum = 0;
             for(int i = 0; i < nums.length; i++){
-                sum += Math.ceil((double)nums[i]/mid);
+                sum += (nums[i] + mid - 1) / mid;
             }
 
             if(sum<=threshold){
