@@ -15,10 +15,12 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thisisparth187/leetcode-solving/tree/master/0014-longest-common-prefix) |
 | [1903-largest-odd-number-in-string](https://github.com/thisisparth187/leetcode-solving/tree/master/1903-largest-odd-number-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/thisisparth187/leetcode-solving/tree/master/1903-largest-odd-number-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -53,6 +55,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/thisisparth187/leetcode-solving/tree/master/0560-subarray-sum-equals-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -76,4 +79,12 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/thisisparth187/leetcode-solving/tree/master/0074-search-a-2d-matrix) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
