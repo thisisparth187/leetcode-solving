@@ -32,6 +32,7 @@
 | [0074-search-a-2d-matrix](https://github.com/thisisparth187/leetcode-solving/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/thisisparth187/leetcode-solving/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/thisisparth187/leetcode-solving/tree/master/0875-koko-eating-bananas) |
@@ -69,6 +70,7 @@
 | [0074-search-a-2d-matrix](https://github.com/thisisparth187/leetcode-solving/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/thisisparth187/leetcode-solving/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/thisisparth187/leetcode-solving/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/thisisparth187/leetcode-solving/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/thisisparth187/leetcode-solving/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0240-search-a-2d-matrix-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -87,4 +90,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
