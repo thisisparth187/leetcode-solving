@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/thisisparth187/leetcode-solving/tree/master/0007-reverse-integer) |
+| [0050-powx-n](https://github.com/thisisparth187/leetcode-solving/tree/master/0050-powx-n) |
 | [0507-perfect-number](https://github.com/thisisparth187/leetcode-solving/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/thisisparth187/leetcode-solving/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/thisisparth187/leetcode-solving/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -94,4 +95,8 @@
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/thisisparth187/leetcode-solving/tree/master/0240-search-a-2d-matrix-ii) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/thisisparth187/leetcode-solving/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
