@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/thisisparth187/leetcode-solving/tree/master/0014-longest-common-prefix) |
+| [1021-remove-outermost-parentheses](https://github.com/thisisparth187/leetcode-solving/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/thisisparth187/leetcode-solving/tree/master/1903-largest-odd-number-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thisisparth187/leetcode-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -99,4 +100,12 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/thisisparth187/leetcode-solving/tree/master/0050-powx-n) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/thisisparth187/leetcode-solving/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/thisisparth187/leetcode-solving/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
