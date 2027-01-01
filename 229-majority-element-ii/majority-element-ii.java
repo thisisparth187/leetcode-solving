@@ -1,7 +1,6 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
         int n = nums.length;
-        if(n == 1) return List.of(nums[0]);
         int count1 = 0;
         int count2 = 0;
         int e1 = Integer.MIN_VALUE, e2 = Integer.MIN_VALUE;
@@ -32,13 +31,12 @@ class Solution {
             }
         }
 
-        if(count1 >= ((n/3) + 1)){
+        if(count1 > n/3){
             l.add(e1);
         }
-        if(count2 >= ((n/3) + 1)){
+        if(count2 > n/3){
             l.add(e2);
         }
-        Collections.sort(l);
         return l;
     }
 }
